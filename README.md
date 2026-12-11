@@ -17,6 +17,12 @@ Dados → Estatística Descritiva → ESDA → Testes → Moran → IDW → Krig
 
 ---
 
+## Exemplo de resultado
+
+[![Mapa LISA com agrupamentos e pontos sem significância](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/projects/aldino/lisa-map.webp)](https://portifolio-henrique-aguiar-de-souza-pellas-projects.vercel.app/pt/projects/aldino)
+
+Neste exemplo publicado no estudo de caso, o mapa LISA distingue agrupamentos locais de valores altos (Alto–Alto) e baixos (Baixo–Baixo) dos pontos sem significância estatística.
+
 ## Sumário
 
 - [Arquitetura](#arquitetura)
